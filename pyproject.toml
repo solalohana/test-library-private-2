@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61", "setuptools-scm>=8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "test-library-private-2"
+dynamic = ["version"]
+description = "Private test package that depends on test-library-private"
+dependencies = [
+    "test-library-private @ git+https://github.com/solalohana/test-library-private.git@v0.1.0"
+]
+
+[tool.setuptools_scm]
